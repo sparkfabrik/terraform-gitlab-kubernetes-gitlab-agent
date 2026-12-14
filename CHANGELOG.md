@@ -8,6 +8,10 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Bump default `helm_chart_version` from `2.32.0` to `2.33.0` (GitLab Agent for Kubernetes 19.5.0)
+
 ## [1.6.0] - 2026-10-16
 
 [Compare with previous version](https://github.com/sparkfabrik/terraform-gitlab-kubernetes-gitlab-agent/compare/1.5.0...1.6.0)
